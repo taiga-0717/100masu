@@ -1,0 +1,57 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --border: #d4d0c8;
+  --text: #1a1a18;
+  --text-muted: #888780;
+  --accent: #1a1a18;
+  --header-bg: #f0ede4;
+  --row-highlight: #d9a84e;
+  --col-highlight: #4e8fd9;
+  --cell-size: 42px;
+}
+
+@media (max-width: 600px) {
+  :root {
+    --cell-size: 32px;
+  }
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', sans-serif;
+  min-height: 100vh;
+}
+
+@media print {
+  :root {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --border: #999;
+    --text: #000000;
+    --text-muted: #555;
+    --header-bg: #e8e8e8;
+    --cell-size: 38px;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+  }
+
+  .print-area {
+    padding: 0 !important;
+    max-width: none !important;
+  }
+}
